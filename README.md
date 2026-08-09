@@ -4,6 +4,10 @@
 > `@observer-protocol/x402-op-authorize` published before 2026-08-05 name *this* repository in their `repository` field
 > and their `gitHead` resolves against *this* history, which is why this repository stays public and
 > readable rather than being deleted. New releases come from `op-adapters`.
+>
+> **On the cross-rail budget below.** It is not adversarially binding. It is enforced against
+> a local append-only file the agent itself owns and can reset, shared only by adapters
+> co-located in one process, and it has never run in production.
 
 # x402-op-authorize
 
